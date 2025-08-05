@@ -1,0 +1,13 @@
+# ---- OS / Editor ----
+.vscode/
+
+# ---- C# / .NET ----
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.db
+*.cache
+*.config
+*.nupkg
